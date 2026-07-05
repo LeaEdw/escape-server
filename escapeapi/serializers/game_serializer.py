@@ -1,5 +1,6 @@
 from rest_framework import serializers
-from escapeapi.models import Game, GameImage
+from escapeapi.models import Game, GameImage, Location
+from .location_serializer import LocationSerializer
 
 
 class GameImageSerializer(serializers.ModelSerializer):
@@ -10,6 +11,13 @@ class GameImageSerializer(serializers.ModelSerializer):
 
 class GameSerializer(serializers.ModelSerializer):
     images = GameImageSerializer(many=True, read_only=True)
+    locations = LocationSerializer(many=True, read_only=True)
+    location_ids = serializers.PrimaryKeyRelatedField(
+        queryset = Location.objects.all(),
+        many = True,
+        write_only = True,
+        source = 'locations'
+    )
 
     class Meta:
         model = Game
@@ -21,6 +29,7 @@ class GameSerializer(serializers.ModelSerializer):
             "active_status",
             "number_of_players",
             "age_recommendation",
-            "location",
+            "locations",
+            "location_ids",
             "images",
         ]

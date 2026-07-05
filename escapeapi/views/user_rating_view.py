@@ -11,4 +11,4 @@ class UserRatingViewSet(viewsets.ModelViewSet):
         if game_id is not None: 
             game_ratings = game_ratings.filter(game=game_id)
         return game_ratings
-    
+   

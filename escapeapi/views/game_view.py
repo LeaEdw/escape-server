@@ -9,7 +9,7 @@ class GameViewSet(viewsets.ModelViewSet):
     serializer_class = GameSerializer
 
     def get_permissions(self):
-        if self.action in ['create', 'update', 'destroy']:
+        if self.action in ['POST', 'PUT', 'PATCH', "DELETE"]:
             return [IsAdminUser()]
         return [IsAuthenticated()]
     
