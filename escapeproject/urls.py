@@ -5,6 +5,7 @@ from rest_framework.authtoken.views import obtain_auth_token
 from escapeapi.views import (
     login_user,
     register_user,
+    profile,
     UserViewSet,
     LocationViewSet,
     GameViewSet,
@@ -14,6 +15,8 @@ from escapeapi.views import (
     ReactionViewSet,
     UserReactionViewSet,
 )
+from django.conf import settings
+from django.conf.urls.static import static
 
 router = routers.DefaultRouter(trailing_slash=False)
 router.register(r'users', UserViewSet, basename='user')
@@ -30,6 +33,7 @@ urlpatterns = [
     path('', include(router.urls)),
     path('admin/', admin.site.urls),
     path('login', login_user),
-    path('register', register_user)
-]
+    path('register', register_user),
+    path('profile', profile)
+] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
