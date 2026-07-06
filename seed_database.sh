@@ -9,3 +9,4 @@ python3 manage.py loaddata games
 python3 manage.py loaddata game_images
 python3 manage.py loaddata reactions
 python3 manage.py loaddata ratings
+python3 manage.py loaddata comments
