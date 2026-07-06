@@ -24,7 +24,7 @@ router.register(r'locations', LocationViewSet, basename='location')
 router.register(r'games', GameViewSet, basename='game')
 router.register(r'ratings', UserRatingViewSet, basename='rating')
 router.register(r'escapetimes', EscapeTimeViewSet, basename='escapetime')
-router.register(r'comment', CommentViewSet, basename='comment')
+router.register(r'comments', CommentViewSet, basename='comment')
 router.register(r'reactions', ReactionViewSet, basename='reaction')
 router.register(r'userreaction', UserReactionViewSet, basename='userreaction')
 

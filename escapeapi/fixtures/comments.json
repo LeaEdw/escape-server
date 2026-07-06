@@ -1,0 +1,387 @@
+[
+  {
+    "model": "escapeapi.comment",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "game": 1,
+      "title": "Escaped with 2 minutes to spare!",
+      "comment_body": "Prison Break was intense from start to finish. The warden's chess theme kept throwing us off. Highly recommend for groups who like a real challenge.",
+      "created_at": "2026-02-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "game": 2,
+      "title": "So much fun with friends",
+      "comment_body": "Murder with A Side of Meatballs had us laughing the whole time. The whodunnit twist at the end was clever and totally caught us off guard.",
+      "created_at": "2026-02-02T14:30:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 3,
+    "fields": {
+      "user": 3,
+      "game": 3,
+      "title": "Chilling atmosphere",
+      "comment_body": "Legend of the Yeti nailed the eerie mountain vibe. Great set design and the puzzles felt connected to the story instead of random.",
+      "created_at": "2026-02-03T09:15:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 4,
+    "fields": {
+      "user": 4,
+      "game": 4,
+      "title": "Heist was a blast",
+      "comment_body": "We felt like real spies sneaking through the gallery. The security laser section was a great touch, definitely coming back for more.",
+      "created_at": "2026-05-04T16:45:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "game": 5,
+      "title": "Perfect for our kids",
+      "comment_body": "Took my two young kids to Kids Mode and the guide was fantastic with them. They talked about it for weeks afterward.",
+      "created_at": "2026-02-05T11:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 6,
+    "fields": {
+      "user": 6,
+      "game": 6,
+      "title": "Spy mission gone right",
+      "comment_body": "Special Ops: Mysterious Market had a great escalating tension throughout. The market setting felt authentic and immersive.",
+      "created_at": "2026-02-06T13:20:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 7,
+    "fields": {
+      "user": 7,
+      "game": 7,
+      "title": "Creepy in the best way",
+      "comment_body": "The Depths gave me chills the entire time. Loved the submarine intro and the sound design down in the lab.",
+      "created_at": "2026-02-07T18:10:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 8,
+    "fields": {
+      "user": 8,
+      "game": 8,
+      "title": "Yeehaw, we made it big",
+      "comment_body": "Nashville was such a fun theme, loved the country music touches throughout. Great for a lighter, more playful group outing.",
+      "created_at": "2025-12-08T15:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 9,
+    "fields": {
+      "user": 9,
+      "game": 9,
+      "title": "Indiana Jones vibes",
+      "comment_body": "Ruins: Forbidden Treasure had some really clever hidden compartments. Took us the full hour but we found the treasure just in time.",
+      "created_at": "2026-02-09T12:40:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 10,
+    "fields": {
+      "user": 10,
+      "game": 10,
+      "title": "Nostalgic and fun",
+      "comment_body": "Playground brought back so many school memories. A lighthearted option that worked well for our mixed-age group.",
+      "created_at": "2026-02-10T17:25:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 11,
+    "fields": {
+      "user": 1,
+      "game": 11,
+      "title": "Blew our minds (literally)",
+      "comment_body": "Cosmic Crisis had a great sense of urgency with the countdown. The final sabotage sequence was such a satisfying finish.",
+      "created_at": "2026-01-11T10:50:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 12,
+    "fields": {
+      "user": 2,
+      "game": 12,
+      "title": "Time travel done well",
+      "comment_body": "Timeliner had such creative transitions between eras. Each room felt completely different, which kept things exciting the whole time.",
+      "created_at": "2026-03-12T09:35:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 13,
+    "fields": {
+      "user": 3,
+      "game": 13,
+      "title": "Struck gold, barely",
+      "comment_body": "Gold Rush was trickier than expected. The cabin theme was well done and the final puzzle had a great payoff.",
+      "created_at": "2026-02-13T14:05:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 14,
+    "fields": {
+      "user": 4,
+      "game": 14,
+      "title": "Team vs team was a great twist",
+      "comment_body": "Sabotage's competitive format made it so much more intense than a normal escape room. Loved bluffing the other team over the phone line.",
+      "created_at": "2026-02-14T19:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 15,
+    "fields": {
+      "user": 5,
+      "game": 15,
+      "title": "Trust no one indeed",
+      "comment_body": "Classified kept us on edge the entire time trying to figure out who to trust. Great pacing and a satisfying reveal at the end.",
+      "created_at": "2026-02-15T11:30:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 16,
+    "fields": {
+      "user": 6,
+      "game": 1,
+      "title": "Best room we've done",
+      "comment_body": "Prison Break has such a great flow between puzzles. The secret passage reveal got a genuine gasp out of our whole group.",
+      "created_at": "2026-02-16T10:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 17,
+    "fields": {
+      "user": 9,
+      "game": 1,
+      "title": "Tough but fair",
+      "comment_body": "We didn't escape in time but had a blast trying. The warden actor really committed to the role and made it memorable.",
+      "created_at": "2026-02-17T13:45:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 18,
+    "fields": {
+      "user": 7,
+      "game": 2,
+      "title": "Hilarious theme",
+      "comment_body": "Loved the Italian restaurant setting for Murder with A Side of Meatballs. Great for a group that wants comedy mixed with mystery.",
+      "created_at": "2026-02-18T15:20:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 19,
+    "fields": {
+      "user": 10,
+      "game": 3,
+      "title": "Cold never bothered us anyway",
+      "comment_body": "Legend of the Yeti has some genuinely clever misdirection. The outpost setting felt authentic and a little unsettling in a good way.",
+      "created_at": "2026-02-19T09:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 20,
+    "fields": {
+      "user": 8,
+      "game": 4,
+      "title": "Slick and stylish",
+      "comment_body": "The Heist felt like being in a movie. Every prop was detailed and the curator's traps were genuinely tricky to get past.",
+      "created_at": "2026-02-20T17:10:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 21,
+    "fields": {
+      "user": 2,
+      "game": 5,
+      "title": "Great intro to escape rooms",
+      "comment_body": "Brought my niece and nephew to The Heist Kids Mode and it was the perfect first escape room experience for them.",
+      "created_at": "2026-02-21T12:30:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 22,
+    "fields": {
+      "user": 3,
+      "game": 6,
+      "title": "Edge of our seats",
+      "comment_body": "Special Ops: Mysterious Market ramps up so quickly. The nuclear threat twist genuinely surprised everyone in our group.",
+      "created_at": "2026-02-22T14:50:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 23,
+    "fields": {
+      "user": 1,
+      "game": 7,
+      "title": "Loved the deep sea theme",
+      "comment_body": "The Depths had incredible attention to detail with the lab equipment and lighting. Genuinely one of the creepier rooms we've tried.",
+      "created_at": "2026-02-23T18:40:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 24,
+    "fields": {
+      "user": 4,
+      "game": 8,
+      "title": "Had a blast",
+      "comment_body": "Nashville was such a fun, upbeat change of pace from the usual thriller-style rooms. Great for a birthday group.",
+      "created_at": "2026-02-24T11:15:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 25,
+    "fields": {
+      "user": 5,
+      "game": 9,
+      "title": "Jungle adventure done right",
+      "comment_body": "Ruins: Forbidden Treasure has some really satisfying mechanical puzzles. The final treasure reveal was worth the wait.",
+      "created_at": "2026-02-25T16:00:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 26,
+    "fields": {
+      "user": 6,
+      "game": 10,
+      "title": "Fun for the whole family",
+      "comment_body": "Playground was a great pick for our mixed group of kids and adults. Everyone had something they could contribute to.",
+      "created_at": "2026-02-26T10:25:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 27,
+    "fields": {
+      "user": 7,
+      "game": 11,
+      "title": "Out of this world",
+      "comment_body": "Cosmic Crisis has a genuinely thrilling countdown clock mechanic. The spaceship set design sold the whole experience.",
+      "created_at": "2026-02-27T13:35:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 28,
+    "fields": {
+      "user": 8,
+      "game": 12,
+      "title": "Loved jumping through eras",
+      "comment_body": "Timeliner keeps things fresh the entire time since each century felt like a brand new room. Really creative concept overall.",
+      "created_at": "2026-02-28T15:45:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 29,
+    "fields": {
+      "user": 9,
+      "game": 13,
+      "title": "Great western theme",
+      "comment_body": "Gold Rush had a really satisfying final puzzle sequence. The cabin details made it feel like a real 1800s homestead.",
+      "created_at": "2026-03-01T09:50:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 30,
+    "fields": {
+      "user": 10,
+      "game": 14,
+      "title": "So much strategy involved",
+      "comment_body": "Sabotage was unlike any escape room we've done. Competing against another team added a layer of tension we loved.",
+      "created_at": "2026-03-02T17:20:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 31,
+    "fields": {
+      "user": 2,
+      "game": 15,
+      "title": "Espionage thrills",
+      "comment_body": "Classified had a great mix of intel gathering and code breaking. Kept us guessing about the traitor until the very end.",
+      "created_at": "2026-03-03T12:10:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 32,
+    "fields": {
+      "user": 3,
+      "game": 4,
+      "title": "Went back a second time",
+      "comment_body": "The Heist was so good we brought a different group back to try it again. Just as fun the second time around.",
+      "created_at": "2026-03-04T14:00:00Z"
+    }
+  },
+  {
+  "model": "escapeapi.comment",
+  "pk": 33,
+  "fields": {
+    "user": 4,
+    "game": 6,
+    "title": "Teamwork was key",
+    "comment_body": "Great teamwork room, everyone had a job to do at all times. Special Ops: Mysterious Market never felt slow.",
+    "created_at": "2026-03-05T16:30:00Z"
+  }
+},
+  {
+    "model": "escapeapi.comment",
+    "pk": 34,
+    "fields": {
+      "user": 5,
+      "game": 12,
+      "title": "Would do it again",
+      "comment_body": "Timeliner's puzzle variety kept things interesting throughout. Definitely one of the more replayable concepts we've seen.",
+      "created_at": "2026-03-06T10:15:00Z"
+    }
+  },
+  {
+    "model": "escapeapi.comment",
+    "pk": 35,
+    "fields": {
+      "user": 6,
+      "game": 9,
+      "title": "Sweaty palms the whole time",
+      "comment_body": "Ruins: Forbidden Treasure had some tense trap mechanisms that kept everyone on edge until the final chamber opened.",
+      "created_at": "2026-03-07T18:05:00Z"
+    }
+  }
+]

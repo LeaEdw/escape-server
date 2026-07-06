@@ -1,7 +1,7 @@
 from rest_framework import serializers
 from escapeapi.models import Game, GameImage, Location
 from .location_serializer import LocationSerializer
-
+from .comment_serializer import CommentSerializer
 
 class GameImageSerializer(serializers.ModelSerializer):
     class Meta:
@@ -18,6 +18,7 @@ class GameSerializer(serializers.ModelSerializer):
         write_only = True,
         source = 'locations'
     )
+    comments = CommentSerializer(many=True, read_only=True)
 
     class Meta:
         model = Game
@@ -32,4 +33,5 @@ class GameSerializer(serializers.ModelSerializer):
             "locations",
             "location_ids",
             "images",
+            "comments",
         ]
