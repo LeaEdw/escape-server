@@ -8,7 +8,7 @@
       "password": "pbkdf2_sha256$1000000$VEIy3s4zfAVTWKMZR1oVdv$l0Fd4BGpjSC6QrJTyBJcykjSntC/V5TrUGw1t5TVsSU=",
       "first_name": "Lea",
       "last_name": "Edwards",
-      "profile_image": "https://picsum.photos/seed/lea/200",
+      "profile_image": "http://localhost:8000/media/games/userImages/lea.jpg",
       "is_admin": true,
       "is_staff": true,
       "is_active": true,

@@ -37,8 +37,7 @@ class UserSerializer(serializers.ModelSerializer):
             "created_at",
             "about_me",
             "favorite_game",
-            "favorite"
-            "_game_id",
+            "favorite_game_id",
             "wants_to_play_next",
             "wants_to_play_next_id",
         ]
