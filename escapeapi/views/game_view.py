@@ -9,10 +9,16 @@ from escapeapi.serializers import EscapeTimeSerializer, GameSerializer
 
 
 class GameViewSet(viewsets.ModelViewSet):
-    queryset = Game.objects.all().prefetch_related(
-        "locations", "comments", "escapetimes"
-    )
     serializer_class = GameSerializer
+
+    def get_queryset(self):
+        queryset = Game.objects.all().prefetch_related(
+            "locations", "comments", "escapetimes"
+        )
+        include_archived = self.request.query_params.get("include_archived")
+        if include_archived != "true":
+            queryset = queryset.filter(active_status=True)
+        return queryset
 
     @action(detail=True, methods=["get"])
     def leaderboard(self, request, pk=None):
