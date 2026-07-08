@@ -11,3 +11,4 @@ class EscapeTimeSerializer(serializers.ModelSerializer):
     class Meta:
         model = EscapeTime
         fields = ['id', 'user', 'game', 'approval_status', 'escape_time', 'submitted_at', 'admin_notes']
+        read_only_fields = ['approval_status', 'submitted_at']
