@@ -1,11 +1,19 @@
+import os
 from rest_framework import viewsets
 from rest_framework.decorators import action
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 
+from django.core.files.storage import default_storage
+from rest_framework.parsers import MultiPartParser, FormParser
+
 from escapeapi.models import Game
 from escapeapi.permissions import IsAdminUser
-from escapeapi.serializers import EscapeTimeSerializer, GameSerializer
+from escapeapi.serializers import (
+    EscapeTimeSerializer,
+    GameSerializer,
+    GameImageSerializer,
+)
 
 
 class GameViewSet(viewsets.ModelViewSet):
@@ -39,6 +47,32 @@ class GameViewSet(viewsets.ModelViewSet):
             return Response(None)
         serializer = EscapeTimeSerializer(time)
         return Response(serializer.data)
+
+    @action(
+        detail=True,
+        methods=["post"],
+        parser_classes=[MultiPartParser, FormParser],
+        permission_classes=[IsAdminUser],
+    )
+    def upload_image(self, request, pk=None):
+        game = self.get_object()
+        image_file = request.FILES.get("image")
+        if not image_file:
+            return Response({"detail": "No image file provided."}, status=400)
+        
+        is_primary = request.data.get("is_primary") in ("true", "True", True, "1")
+        saved_path = default_storage.save(
+            os.path.join("game_images", image_file.name), image_file
+        )
+
+        if is_primary:
+            game.images.filter(is_primary=True).update(is_primary=False)
+
+        game_image = GameImage.objects.create(
+            game=game, image_path=saed_path, is_primary=is_primary
+        )
+        return Response(GameImageSerializer(game_image).data, status=201)
+
 
     def get_permissions(self):
         if self.action in ["create", "update", "partial_update", "destroy"]:

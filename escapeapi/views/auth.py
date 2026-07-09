@@ -35,7 +35,7 @@ def login_user(request):
 
     if authenticated_user is not None: 
         token = Token.objects.get_or_create(user=authenticated_user)
-        return Response({'token': token[0].key})
+        return Response({'token': token[0].key, 'is_admin': authenticated_user.is_admin,})
     else:
         return Response(
             {'reason': 'Invalid credentials'},

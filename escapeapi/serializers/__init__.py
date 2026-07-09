@@ -1,6 +1,6 @@
 from .user_serializer import UserSerializer
 from .location_serializer import LocationSerializer
-from .game_serializer import GameSerializer
+from .game_serializer import GameSerializer, GameImageSerializer
 from .user_rating_serializer import UserRatingSerializer
 from .escape_time_serializer import EscapeTimeSerializer
 from .comment_serializer import CommentSerializer
