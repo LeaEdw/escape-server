@@ -7,7 +7,7 @@ from rest_framework.response import Response
 from django.core.files.storage import default_storage
 from rest_framework.parsers import MultiPartParser, FormParser
 
-from escapeapi.models import Game
+from escapeapi.models import Game, GameImage
 from escapeapi.permissions import IsAdminUser
 from escapeapi.serializers import (
     EscapeTimeSerializer,
@@ -69,7 +69,7 @@ class GameViewSet(viewsets.ModelViewSet):
             game.images.filter(is_primary=True).update(is_primary=False)
 
         game_image = GameImage.objects.create(
-            game=game, image_path=saed_path, is_primary=is_primary
+            game=game, image_path=saved_path, is_primary=is_primary
         )
         return Response(GameImageSerializer(game_image).data, status=201)
 

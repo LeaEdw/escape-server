@@ -6,6 +6,7 @@ from escapeapi.views import (
     login_user,
     register_user,
     profile,
+    upload_profile_image,
     UserViewSet,
     LocationViewSet,
     GameViewSet,
@@ -34,6 +35,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('login', login_user),
     path('register', register_user),
-    path('profile', profile)
+    path('profile', profile),
+    path('profile/upload_image', upload_profile_image),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
