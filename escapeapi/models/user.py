@@ -4,7 +4,7 @@ from django.db import models
 from django.contrib.auth.models import AbstractUser
 
 class User(AbstractUser):
-    profile_image = models.URLField(blank=True, null=False)
+    profile_image = models.URLField(blank=True, null=False, default="/default-avatar.png")
     is_admin = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     about_me = models.TextField(blank=True, null=True)

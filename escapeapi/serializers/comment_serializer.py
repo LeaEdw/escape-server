@@ -17,13 +17,14 @@ class CommentSerializer(serializers.ModelSerializer):
         fields = [
             "id",
             "user",
+            "game",
             "title",
             "comment_body",
             "is_spoiler",
             "is_locked",
             "created_at",
         ]
-        extra_kwargs = {"game": {"write_only: True"}}
+        extra_kwargs = {"game": {"write_only": True}}
 
     def _user_has_escape_time(self, obj):
         request = self.context.get("request")
