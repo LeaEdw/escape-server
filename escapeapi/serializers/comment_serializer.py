@@ -11,6 +11,14 @@ class CommentUserSerializer(serializers.ModelSerializer):
 class CommentSerializer(serializers.ModelSerializer):
     user = CommentUserSerializer(read_only=True)
     is_locked = serializers.SerializerMethodField()
+    read_only_fields = ["user", "is_removed", "removed_at", "removed_by"]
+
+    def to_representation(self, instance):
+            data = super().to_representation(instance)
+            if instance.is_removed:
+                data["content"] = "Removed by admin"
+            return data
+
 
     class Meta:
         model = Comment

@@ -5,6 +5,11 @@ from escapeapi.serializers import CommentSerializer
 class IsCommentOwner(permissions.BasePermission):
     def has_object_permission(self, request, view ,obj):
         return obj.user == request.user
+    
+class IsCommentOwnerOrAdmin(permissions.BasePermission):
+    def has_object_permission(self, request, view, obj):
+        return obj.user == request.user or request.user.is_staff
+    
 
 class CommentViewSet(viewsets.ModelViewSet):
     serializer_class = CommentSerializer
@@ -24,3 +29,13 @@ class CommentViewSet(viewsets.ModelViewSet):
     
     def perform_create(self, serializer):
         serializer.save(user=self.request.user)
+
+    def perform_destroy(self, instance):
+        if instance.user == self.request.user:
+            instance.delete()
+
+        else: 
+            instance.is_removed = True
+            instance.removed_at = timezone.now()
+            instance.removed_by = self.reuqest.user
+            instance.save(update_fields=["is_removed", "removed_at", "removed_by"])
