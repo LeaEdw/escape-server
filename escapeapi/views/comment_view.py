@@ -37,5 +37,5 @@ class CommentViewSet(viewsets.ModelViewSet):
         else: 
             instance.is_removed = True
             instance.removed_at = timezone.now()
-            instance.removed_by = self.reuqest.user
+            instance.removed_by = self.request.user
             instance.save(update_fields=["is_removed", "removed_at", "removed_by"])
